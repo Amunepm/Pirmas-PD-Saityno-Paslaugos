@@ -1,0 +1,11 @@
+<!ELEMENT library (name, establishedYear, rating, open, category, books)>
+        <!ELEMENT name (#PCDATA)>
+        <!ELEMENT establishedYear (#PCDATA)>
+        <!ELEMENT rating (#PCDATA)>
+        <!ELEMENT open (#PCDATA)>
+        <!ELEMENT category (#PCDATA)>
+        <!ELEMENT books (book+)>
+        <!ELEMENT book (title, author, pages)>
+        <!ELEMENT title (#PCDATA)>
+        <!ELEMENT author (#PCDATA)>
+        <!ELEMENT pages (#PCDATA)>

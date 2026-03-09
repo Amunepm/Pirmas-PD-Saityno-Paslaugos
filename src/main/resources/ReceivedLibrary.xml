@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="Library.xsd">
+
+    <name>City Library</name>
+    <establishedYear>1995</establishedYear>
+    <rating>4.5</rating>
+    <open>true</open>
+    <category>A</category>
+
+    <books>
+        <book>
+            <title>Java Basics</title>
+            <author>John Smith</author>
+            <pages>300</pages>
+        </book>
+        <book>
+            <title>Clean Code</title>
+            <author>Robert C. Martin</author>
+            <pages>464</pages>
+        </book>
+        <book>
+            <title>Effective Java</title>
+            <author>Joshua Bloch</author>
+            <pages>416</pages>
+        </book>
+        <book>
+            <title>Design Patterns</title>
+            <author>Erich Gamma</author>
+            <pages>395</pages>
+        </book>
+        <book>
+            <title>Introduction to Algorithms</title>
+            <author>Thomas H. Cormen</author>
+            <pages>1312</pages>
+        </book>
+        <book>
+            <title>Refactoring</title>
+            <author>Martin Fowler</author>
+            <pages>448</pages>
+        </book>
+        <book>
+            <title>Head First Java</title>
+            <author>Kathy Sierra</author>
+            <pages>688</pages>
+        </book>
+        <book>
+            <title>Spring in Action</title>
+            <author>Craig Walls</author>
+            <pages>520</pages>
+        </book>
+        <book>
+            <title>Microservices Patterns</title>
+            <author>Chris Richardson</author>
+            <pages>520</pages>
+        </book>
+        <book>
+            <title>Database Systems</title>
+            <author>Ramez Elmasri</author>
+            <pages>1248</pages>
+        </book>
+    </books>
+
+</library>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<library>
+    <name>Test Library</name>
+    <establishedYear>2000</establishedYear>
+    <rating>4.2</rating>
+    <open>true</open>
+    <category>65</category>
+    <books>
+        <book>
+            <title>Java Programming</title>
+            <author>Author One</author>
+            <pages>300</pages>
+        </book>
+    </books>
+</library>
